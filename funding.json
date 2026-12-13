@@ -1,0 +1,94 @@
+{
+  "version": "v1.0.0",
+  "entity": {
+    "type": "individual",
+    "role": "owner",
+    "name": "Abhaydev K A",
+    "email": "Darkkal44@gmail.com",
+    "phone": "+919400601908",
+    "description": "I'm Abhay, (alias: darkkal44), I'm a first-year BTech CS student and I like to make open source projects for linux whenever I get free from my college(uni) stuff.\nRight now I'm trying to raise funds to replace my 12 year old laptop thats barely holding up so i can actually keep on making new stuff and maintaining my current project!",
+    "webpageUrl": {
+      "url": "https://github.com/Darkkal44/"
+    }
+  },
+  "projects": [
+    {
+      "guid": "qylock",
+      "name": "Qylock",
+      "description": "A collection of greeter setups I've made for sddm as well as lockscreen themes for quickshell for linux!\n\n",
+      "webpageUrl": {
+        "url": "https://github.com/Darkkal44/qylock"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/Darkkal44/qylock"
+      },
+      "licenses": [
+        "spdx:GPL-3.0"
+      ],
+      "tags": [
+        "linux",
+        "sddm",
+        "quickshell",
+        "themes",
+        "games",
+        "customisation"
+      ]
+    },
+    {
+      "guid": "cozytile",
+      "name": "Cozytile",
+      "description": "A cozy little setup for Arch Linux for people to use as a daily driver for their desktop~",
+      "webpageUrl": {
+        "url": "https://github.com/Darkkal44/Cozytile"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/Darkkal44/Cozytile"
+      },
+      "licenses": [
+        "spdx:GPL-3.0"
+      ],
+      "tags": [
+        "cozy",
+        "linux",
+        "setup",
+        "arch-linux",
+        "configuration",
+        "theme",
+        "customisation",
+        "desktop"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "paypal",
+        "type": "payment-provider",
+        "address": "https://paypal.me/abhaydevka",
+        "description": "This is my paypal id!"
+      },
+      {
+        "guid": "upi-id",
+        "type": "payment-provider",
+        "address": "abhaydevka169@okaxis",
+        "description": "This is my upi id!"
+      }
+    ],
+    "plans": [
+      {
+        "guid": "laptop-upgrade",
+        "status": "active",
+        "name": "Laptop Replacement",
+        "description": "The laptop I currently use to make my projects is almost 12 years old and its starting to slow down and its reached a point where I can't even record the screen properly to showcase my projects and the screen of this laptop is extremely small and its affecting my ui related works.. would love to get funds raised so that I can buy a better laptop and start working on the projects I've planned and maintain my existing ones! Thanks a lot in advance to everyone whose trying to help me with this. really means a lot.",
+        "amount": 1500,
+        "currency": "USD",
+        "frequency": "one-time",
+        "channels": [
+          "paypal",
+          "upi-id"
+        ]
+      }
+    ],
+    "history": []
+  }
+}
